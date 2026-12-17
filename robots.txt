@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://siddapper.github.io/sitemap.xml
